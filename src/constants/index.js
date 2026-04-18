@@ -84,8 +84,8 @@ export const projects = [
     description:
       "A modern manga reading platform with bookmarking, offline reading, and personalized recommendations.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/manga-app.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}assets/backgrounds/blanket.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/manga-app.jpg`,
+    bgImage: `${import.meta.env.BASE_URL}/assets/backgrounds/blanket.jpg`,
     frameworks: [
       { id: 1, name: "Flutter" },
       { id: 2, name: "Firebase" },
@@ -99,8 +99,8 @@ export const projects = [
     description:
       "A real estate platform for listing, searching, and managing properties with AI-based recommendations and price estimation.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/real-estate.jpg`,
-    bgImage:`${import.meta.env.BASE_URL}assets/backgrounds/curtains.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/real-estate.jpg`,
+    bgImage:`${import.meta.env.BASE_URL}/assets/backgrounds/curtains.jpg`,
     frameworks: [
       { id: 1, name: "Angular" },
       { id: 2, name: "Java" },
@@ -114,8 +114,8 @@ export const projects = [
     description:
       "An agricultural app to monitor cattle health, breeding cycles, and farm productivity using smart data tracking.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/cowzy.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}assets/backgrounds/map.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/cowzy.jpg`,
+    bgImage: `${import.meta.env.BASE_URL}/assets/backgrounds/map.jpg`,
     frameworks: [
       { id: 1, name: "Flutter" },
       { id: 2, name: "Node.js" },
@@ -129,8 +129,8 @@ export const projects = [
     description:
       "A platform for booking hotels and reserving events with real-time availability, reviews, and secure payments.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/events-hotels.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}assets/backgrounds/poster.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/events-hotels.jpg`,
+    bgImage: `${import.meta.env.BASE_URL}/assets/backgrounds/poster.jpg`,
     frameworks: [
       { id: 1, name: "React" },
       { id: 2, name: "Next.js" },
@@ -144,8 +144,8 @@ export const projects = [
     description:
       "A secure platform connecting women with certified doctors for consultation, guidance, and health education.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/women-health.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}assets/backgrounds/table.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/women-health.jpg`,
+    bgImage: `${import.meta.env.BASE_URL}/assets/backgrounds/table.jpg`,
     frameworks: [
       { id: 1, name: "Vue.js" },
       { id: 2, name: "Laravel" },
@@ -159,8 +159,8 @@ export const projects = [
     description:
       "An e-commerce platform offering wellness and personal care products with a focus on privacy, education, and secure delivery.",
     href: "",
-    image: `${import.meta.env.BASE_URL}assets/projects/ujana.jpg`,
-    bgImage: `${import.meta.env.BASE_URL}assets/backgrounds/curtains.jpg`,
+    image: `${import.meta.env.BASE_URL}/assets/projects/ujana.jpg`,
+    bgImage: `${import.meta.env.BASE_URL}/assets/backgrounds/curtains.jpg`,
     frameworks: [
       { id: 1, name: "Svelte" },
       { id: 2, name: "Node.js" },
