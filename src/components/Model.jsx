@@ -6,7 +6,7 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 
 export function Model(props) {
-  const { nodes, materials } = useGLTF("/models/Main_model.glb");
+  const { nodes, materials } = useGLTF(`${import.meta.env.BASE_URL}/models/Main_model.glb`);
   const groupRef = useRef();
   const mouse = useRef({ x: 0, y: 0 });
   const targetRotation = useRef({ x: 0, y: 0 });
@@ -71,4 +71,4 @@ export function Model(props) {
   );
 }
 
-useGLTF.preload("/models/Main_model.glb");
+useGLTF.preload(`${import.meta.env.BASE_URL}/models/Main_model.glb`);

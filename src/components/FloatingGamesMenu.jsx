@@ -53,7 +53,7 @@ const FloatingGamesMenu = () => {
 
   // Initialize audio element
   useEffect(() => {
-    audioElementRef.current = new Audio("/assets/music/music.mp3");
+    audioElementRef.current = new Audio(`${import.meta.env.BASE_URL}assets/music/music.mp3`);
     audioElementRef.current.volume = 1;
     audioElementRef.current.loop = true; // Optional: loop the music
     

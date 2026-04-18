@@ -21,7 +21,7 @@ const Hero = () => {
   // Robot sound when clicking the robot
   const playRobotSound = () => {
     console.log("hiiiii");
-    const audio = new Audio("/assets/music/robot.mp3"); // Adjust path as needed
+    const audio = new Audio(`${import.meta.env.BASE_URL}assets/music/robot.mp3`); // Adjust path as needed
     audio.volume = 1;
     audio.loop = false;
     audio.currentTime = 0;
